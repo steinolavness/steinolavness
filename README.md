@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hei, eg er Stein Olav 👋
 
-<!--
-**steinolavness/steinolavness** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Eg arbeider med informasjons- og teknologiarkitektur i prosessindustrien og bur i Jondal i Hardanger.
 
-Here are some ideas to get you started:
+**Kva eg er oppteken av**
+- 🏭 Informasjonsstyring, enterprise architecture og data engineering
+- ⚡ Anleggsinformasjon og prosessdata
+- 🕸️ Semantiske modellar, anleggskontekst og kunnskapsgrafar
+- 🤖 Industriell KI og KI-assistert utvikling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Prosjekt**
+- 🚀 [**Fjøraflyg**](https://github.com/steinolavness/fjoraflyg): eit jetpack-spel gjennom Sogndal, bygt og testa av KI ut frå [eitt samla prompt](https://github.com/steinolavness/fjoraflyg/blob/main/fjoraflyg-oneshot-prompt.md)
+
+**Utanom jobb** spring eg, trenar styrke og er på ski når det er snø.
+
+[LinkedIn](https://www.linkedin.com/in/steinolavness)
