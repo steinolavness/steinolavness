@@ -1,4 +1,4 @@
-c# Hei, eg er Stein Olav 👋
+# Hei, eg er Stein Olav 👋
 
 Eg arbeider med informasjons- og teknologiarkitektur i prosessindustrien.
 
